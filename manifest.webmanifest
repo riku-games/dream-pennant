@@ -1,0 +1,17 @@
+{
+ "name": "ドリームペナント",
+ "short_name": "ドリームペナント",
+ "lang": "ja",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#0b2c6b",
+ "theme_color": "#0b2c6b",
+ "icons": [
+  {
+   "src": "icon.png",
+   "sizes": "360x360",
+   "type": "image/png"
+  }
+ ]
+}
